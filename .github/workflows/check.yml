@@ -1,0 +1,13 @@
+name: Check graph distances
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  python:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Reproduce all distance checks and compare to the public transcript
+        run: |
+          python3 verify.py > "$RUNNER_TEMP/distances.txt"
+          diff -u verification.txt "$RUNNER_TEMP/distances.txt"

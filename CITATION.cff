@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite this research note and verification package when using this work."
+title: "Two landmarks suffice for a family of Toeplitz graphs"
+authors:
+  - name: "dylann4500"
+    website: "https://github.com/dylann4500"
+version: "1.0.0"
+date-released: "2026-12-13"
+repository-code: "https://github.com/dylann4500/toeplitz-counterexamples"

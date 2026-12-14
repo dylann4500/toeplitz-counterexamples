@@ -1,0 +1,16 @@
+PASS Toeplitz.lean: 14 theorems, 123 constants, 2.6 s
+  theorems (axioms):
+    Toeplitz.connected: propext, Classical.choice, Quot.sound
+    Toeplitz.dimension_two: propext, Classical.choice, Quot.sound
+    Toeplitz.exact_distance: propext, Classical.choice, Quot.sound
+    Toeplitz.family: propext, Classical.choice, Quot.sound
+    Toeplitz.growing_family: propext, Classical.choice, Quot.sound
+    Toeplitz.infinite_family: propext, Classical.choice, Quot.sound
+    Toeplitz.inner_dist: propext, Classical.choice, Quot.sound
+    Toeplitz.landmarks: propext, Classical.choice, Quot.sound
+    Toeplitz.left_dist: propext, Classical.choice, Quot.sound
+    Toeplitz.nine: propext, Classical.choice, Quot.sound
+    Toeplitz.potential_bound: propext, Classical.choice, Quot.sound
+    Toeplitz.theorem9_false: propext, Classical.choice, Quot.sound
+    Toeplitz.twelve: propext, Classical.choice, Quot.sound
+    Toeplitz.two_neighbors: propext, Classical.choice, Quot.sound

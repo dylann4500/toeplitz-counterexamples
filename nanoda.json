@@ -1,0 +1,11 @@
+{
+  "use_stdin": true,
+  "num_threads": 3,
+  "unpermitted_axiom_hard_error": true,
+  "nat_extension": true,
+  "pp_to_stdout": true,
+  "pp_declars": ["Toeplitz.theorem9_false", "Toeplitz.family", "Toeplitz.growing_family"],
+  "string_extension": true,
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"],
+  "print_success_message": true
+}

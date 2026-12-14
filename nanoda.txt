@@ -1,0 +1,25 @@
+theorem Toeplitz.theorem9_false : Not Toeplitz.Theorem9 := _
+
+theorem Toeplitz.family :
+  forall {s t : Nat},
+  LE.le (OfNat.ofNat 2) s → LE.le (HAdd.hAdd (HMul.hMul (OfNat.ofNat 2) s) (OfNat.ofNat 3)) t → Eq
+    (Toeplitz.metricDimension (Toeplitz.graph (HAdd.hAdd t s) t)) (OfNat.ofNat 2) :=
+  _
+
+theorem Toeplitz.growing_family (s : Nat) (hs : LE.le (OfNat.ofNat 3) s) :
+  let t : Nat := HAdd.hAdd (HMul.hMul (OfNat.ofNat 2) s) (OfNat.ofNat 3);
+  let n : Nat := HAdd.hAdd t s;
+  And (Odd t)
+    (And (LE.le (OfNat.ofNat 5) t)
+      (And (LE.le (HAdd.hAdd t (OfNat.ofNat 2)) n)
+        (And (SimpleGraph.Connected (Toeplitz.graph n t))
+          (Ne (Toeplitz.metricDimension (Toeplitz.graph n t)) (OfNat.ofNat 3))))) :=
+  _
+
+axiom propext {a b : Prop} : Iff a b → Eq a b
+
+axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
+
+axiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)
+
+Checked 6277 declarations with no errors
