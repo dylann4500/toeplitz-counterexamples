@@ -8,7 +8,7 @@ Theorem 9 of [Liu et al. (2019)](https://doi.org/10.1109/ACCESS.2019.2938579) sa
 
 Run `python3 verify.py` to check the example and find every resolving pair. No packages, model access or cloud account required.
 
-**What we verified.** An infinite family violates the published equality. Codex found the examples and wrote the proof in Lean 4. [Finquiry](https://github.com/dylann4500/finquiry) supplied the Lean audit, and Nanoda independently checked the exported proof.
+**What we verified.** An infinite family violates the published equality. This is a case study for [Finquiry](https://github.com/dylann4500/finquiry). Codex found a 12-vertex counterexample and proved the general case in Lean 4. Finquiry audited the proof for gaps and unexpected axioms, and Nanoda independently checked the export.
 
 **What remains open to review.** The note has not been peer reviewed. An [earlier theorem on theta graphs](https://arxiv.org/abs/2203.07335) already implies the smallest subfamily. The example above has four vertices of degree three and falls outside that class. We welcome references to previous corrections or other results implying the larger family.
 
@@ -58,10 +58,6 @@ An optional direct lean4lean invocation rejected the compiled module header befo
 - `Theorem9` states the full claim universally. Step 1 ensures connectivity. The formal proof of `connected` covers all the witnesses. `theorem9_false` proves the negation using the twelve-vertex graph.
 - `exact_distance` proves a shortest-path certificate by descent and an inequality along every walk. `left_dist` and `inner_dist` certify the formulas, `landmarks` proves injectivity, and `two_neighbors` rules out a singleton. `family` proves the general equality without requiring odd t. `growing_family` checks all the original hypotheses for the subfamily t=2s+3.
 - Paper-to-Lean correspondence and priority remain matters for human review. The handwritten proof, script and Lean file were prepared in the same Codex session. The software checks do not establish priority.
-
-## Role of Finquiry
-
-The earlier Claude work supplied a research queue, a record of failed novelty checks and a cached Lean environment. Codex searched for the Toeplitz example, derived the general family and wrote the proof and checkers. Finquiry's lean-check audited the Lean code for compilation, proof gaps and nonstandard axioms. This was a selective use of Finquiry. No unattended research loop or independent agent referee was run.
 
 ## Credit and licensing
 
